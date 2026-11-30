@@ -53,7 +53,7 @@ public class SatelliteFlightScript : MonoBehaviour
                 {
                     int research = _currentRun.TargetResearchLeft;
 
-                    Log("You sent {0} signal.", new string[] { "an idle", "a thrust", "a right turn", "a left turn" });
+                    Log("You sent {0} signal.", new string[] { "an idle", "a thrust", "a right turn", "a left turn" }[i2]);
                     if (i2 != 0 && _currentRun.PlayerFuel <= 0)
                     {
                         Log("You are out of fuel, so the satellite will idle instead.");
